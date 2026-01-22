@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Engagement Event</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO (Autoplay if supported) -->
+<audio id="bgMusic" autoplay loop>
+    <source src="audio/music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- VIDEO BACKGROUND -->
+<div class="video-container">
+    <video autoplay muted loop playsinline>
+        <source src="video/background.mp4" type="video/mp4">
+    </video>
+    <div class="overlay-gradient"></div>
+</div>
+
+<!-- SIDE IMAGES -->
+<img src="C:\Users\saran\Downloads\engagement event\images\image1.jpg.jpg" class="side-image left" loading="lazy">
+<img src="C:\Users\saran\Downloads\engagement event\images\image1.jpg.jpg"" class="side-image right" loading="lazy">
+
+<!-- MAIN CONTENT -->
+<div class="content">
+
+    <h2>Engagement Event</h2>
+    <p class="date">January 24, 2026</p>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown">
+        <span><b id="days">0</b> Days</span>
+        <span><b id="hours">0</b> Hours</span>
+        <span><b id="minutes">0</b> Minutes</span>
+        <span><b id="seconds">0</b> Seconds</span>
+    </div>
+
+    <!-- VENUE -->
+    <h3>Venue</h3>
+    <img src="C:\Users\saran\Downloads\engagement event\images\venue.jpg.jpg" class="venue-img">
+    <img src="images/qrcode.png" class="qr-img">
+
+    <a class="map-link"
+       href="https://maps.app.goo.gl/xaRtPxEkxqgoxDzr8"
+       target="_blank">
+        📍 Tap to Open Google Maps
+    </a>
+
+    <!-- RSVP -->
+    <a class="rsvp"
+       href="https://wa.me/message/TKY5HRGDJDR4N1"
+       target="_blank">
+        RSVP on WhatsApp
+    </a>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
